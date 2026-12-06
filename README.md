@@ -15,6 +15,10 @@ Make it quick and easy to find color combinations for websites, design projects,
 
 No frameworks or package installation are required.
 
+
+<img width="1884" height="1776" alt="screencapture-file-Users-nandparikh-Documents-ChatGPT-Color-Pallate-Selector-App-index-html-2026-12-06-16_14_41" src="https://github.com/user-attachments/assets/2adbca6e-7d10-4cd6-b729-862b9bf19d69" />
+
+
 ## How It Works
 
 1. The app displays five colors with their HEX codes.
