@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8f8f5" />
+  <meta name="description" content="Find your next favorite color combination. Generate, lock, and copy beautiful color palettes." />
+  <title>Palette — Color Palette Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Palette home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>palette<span class="brand-period">.</span></span></a>
+      <div class="topbar-note"><span class="live-dot"></span> Your next great idea starts here</div>
+      <a class="about-link" href="#how-it-works">How it works <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span>✳</span> THE COLOR PLAYGROUND</div>
+        <h1 id="page-title">A little color goes<br class="desktop-break" /> a <span>long way.</span></h1>
+        <p class="intro-copy">Find the colors that feel just right. Make a palette, keep the good ones, and let inspiration do its thing.</p>
+      </section>
+
+      <section class="workspace" aria-label="Color palette generator">
+        <div class="palette-card">
+          <div class="swatches" id="swatches" aria-live="polite" aria-label="Current color palette"></div>
+          <div class="palette-footer">
+            <div class="palette-meta"><span class="palette-meta-dot"></span><span id="palette-label">A fresh palette</span><span class="meta-divider">·</span><span>5 colors</span></div>
+            <button class="copy-all" id="copy-all" type="button"><span class="copy-icon" aria-hidden="true">▣</span><span>Copy palette</span></button>
+          </div>
+        </div>
+        <div class="control-row">
+          <div class="tip"><span class="keycap">Space</span><span>to generate</span><span class="tip-divider">·</span><span>Click a color to copy</span></div>
+          <button class="generate-button" id="generate" type="button"><span class="sparkle" aria-hidden="true">✳</span><span>Generate palette</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+
+      <section class="purpose" aria-label="About the palette generator">
+        <article class="purpose-card">
+          <span class="section-kicker">THE OBJECTIVE</span>
+          <h2>Turn a spark into a palette.</h2>
+          <p>Palette helps you discover a coordinated set of five colors for your next design, mood board, presentation, or creative project. Explore combinations, keep the shades you like, and take the HEX values with you.</p>
+        </article>
+        <article class="purpose-card problem-card">
+          <span class="section-kicker">THE PROBLEM IT SOLVES</span>
+          <h2>Less searching. More making.</h2>
+          <p>Finding colors that work well together can slow a project down. Instead of opening color lists and copying shades one at a time, quickly generate a palette, lock favorites in place, and copy a color or the whole set.</p>
+        </article>
+      </section>
+
+      <section class="how" id="how-it-works" aria-labelledby="how-title">
+        <div class="how-heading"><span class="section-kicker">HOW TO USE IT</span><h2 id="how-title">Make it yours.</h2></div>
+        <div class="steps">
+          <article class="step"><span class="step-number">01</span><div><h3>Generate</h3><p>Click “Generate palette” or press Space for a new mix of five colors.</p></div></article>
+          <article class="step"><span class="step-number">02</span><div><h3>Lock favorites</h3><p>Tap the lock on any color to keep it while you generate the rest again.</p></div></article>
+          <article class="step"><span class="step-number">03</span><div><h3>Copy and create</h3><p>Click a HEX code to copy one color, or choose “Copy palette” for all five.</p></div></article>
+        </div>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <div class="faq-heading"><span class="section-kicker">GOOD TO KNOW</span><h2 id="faq-title">Frequently asked questions.</h2><p>A few quick answers to help you get started.</p></div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>How do I generate a new palette?</summary><p>Click the “Generate palette” button, or press the Space bar when you’re not focused on a button or text field.</p></details>
+          <details class="faq-item"><summary>What happens when I lock a color?</summary><p>A locked color stays in the same palette position while the other colors are replaced. Tap its lock again whenever you want it to change.</p></details>
+          <details class="faq-item"><summary>How do I copy a color or palette?</summary><p>Click a color’s HEX code to copy that value. Use “Copy palette” to copy all five HEX codes together.</p></details>
+          <details class="faq-item"><summary>Can I use these colors in my own project?</summary><p>Yes. Copy the HEX values and paste them into your design tool, website styles, or wherever you set colors.</p></details>
+          <details class="faq-item"><summary>Why did copying not work?</summary><p>Clipboard access depends on your browser and page permissions. If copying is unavailable, open the app in a modern browser and allow clipboard access for the page.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer><span>Developed by <strong>Nrup Parikh</strong> with <strong>Codex</strong></span><span class="footer-swatch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
